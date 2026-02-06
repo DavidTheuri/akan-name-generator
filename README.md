@@ -1,5 +1,8 @@
 # akan-name-generator
 
+## Live Demo
+https://davidtheuri.github.io/akan-name-generator/
+
 ## Project Description
 Akan Name Generator is a simple web application that helps users find their Akan name based on their date of birth and gender.
 
