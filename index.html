@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barriecito&family=Moo+Lah+Lah&family=Rubik+Distressed&family=Rubik+Puddles&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>Akan name Finder</h1>
+         <p>Find your Akan name in seconds.<br> Enter your birthday and gender to discover the traditional Ghanaian name linked to the day you were born.</p>
+
+        <div class="input-group">
+          <h3>Enter your Details :</h3>
+        
+            <label for="day">day</label>
+            <input type="number"  id="day" placeholder="DD" min="1" max="31">
+
+            <label for="month">month</label>
+            <input type="number" name="month" id="month" placeholder="MM" min="1" max="12">
+
+            <label for="year">year</label>
+            <input type="number" name="year" id="year" placeholder="YYYY" min="1900" max="2100" step="5">
+        </div>
+            
+        <div class="gender-selection">
+                 <input type="radio" name="gender" id="male" value="male">Male
+                 <input type="radio" name="gender" id="female" value="female">Female
+        </div>
+           
+ 
+       <button onclick="generateName()">Get Akan Name</button>
+        <!-- <button type="button" onclick="location.reload()">Reset</button> -->
+
+       <p id="result"></p>
+        
+    </div>
+    <script src="script.js"></script>
+    
+</body>
+</html>
